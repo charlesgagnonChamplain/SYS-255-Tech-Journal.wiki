@@ -2,7 +2,7 @@
 
 
 We will:
-*
+* 
 
 ### Steps and Notes
 * 
