@@ -2,3 +2,4 @@
 
 ## LABS
 * [Lab 1 - Environment Setup](https://github.com/charlesgagnonChamplain/SYS-255-Tech-Journal/wiki/Lab-1-%E2%80%90-Environment-Setup)
+* [Lab 2 - Server 2019, ADDS, DNS](https://github.com/charlesgagnonChamplain/SYS-255-Tech-Journal/wiki/Lab-2-%E2%80%90-Server-2019,-ADDS,-and-DNS)
