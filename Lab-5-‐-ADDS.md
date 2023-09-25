@@ -11,7 +11,9 @@
 * 
 
 ### Extra
-* Plan for next weeks assessment - 
+* Plan for next weeks assessment - Create a detailed plan of how to prepare for next week’s assessment. This plan should include a Current Network Diagram (example tool: https://app.diagrams.net) containing at least devices, hostnames, IPs, services, and “cabling”.
+
+
 
 ### Links
 * Lab Description - https://docs.google.com/document/d/1x9crY4B8ykKc1JTd3JYN8G-cKPt9YJsb_GH1wrTxhoo/edit
