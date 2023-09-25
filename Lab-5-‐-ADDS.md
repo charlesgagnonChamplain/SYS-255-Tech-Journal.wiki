@@ -14,5 +14,5 @@
 * Plan for next weeks assessment - 
 
 ### Links
-* Lab Description - 
-* Personal Lab - 
+* Lab Description - https://docs.google.com/document/d/1x9crY4B8ykKc1JTd3JYN8G-cKPt9YJsb_GH1wrTxhoo/edit
+* Personal Lab - https://docs.google.com/document/d/1tCWWgWm7qrmE2V0HaiCqEEMCQxogE1KVjQJ-jSwPzxI/edit
