@@ -22,7 +22,3 @@ Group Policy, on the other hand, is a feature within Active Directory that allow
 
 ### Extra
 * Plan for next weeks assessment - I will be reviewing my tech journal and labs in preparation for the assessment and I am going to make a large document combining them all together with all of my notes to have a single place I need to look. I will restore the snapshots I made from the beginning of the semester and practice redoing the important steps in this process as well.
-
-### Links
-* Lab Description - https://docs.google.com/document/d/1x9crY4B8ykKc1JTd3JYN8G-cKPt9YJsb_GH1wrTxhoo/edit
-* Personal Lab - https://docs.google.com/document/d/1tCWWgWm7qrmE2V0HaiCqEEMCQxogE1KVjQJ-jSwPzxI/edit
