@@ -15,7 +15,3 @@ We will:
 * IPV4 Properties adjustments to screenshot in lab
 * Go to 10.0.5.2 in web browser to access pfSense and login with default passwords also in Canvas
 * Setup wizard using parameters
-
-### Links
-* Lab Description - https://docs.google.com/document/d/1-XcJ2gEjgBkTEluPB4NYKCjHchag2m1UZANIAqLSLMU/edit
-* Personal Lab - https://docs.google.com/document/d/1krs43IFjVgi9pOzpPagHVgJztlZa0IdLxfisWOk_v_A/edit?usp=sharing
