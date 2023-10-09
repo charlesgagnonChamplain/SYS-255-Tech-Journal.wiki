@@ -18,7 +18,3 @@ It is very rare that you will find an enterprise that is either fully Windows, M
 * Use ssh command to remote access into charles@dhcp01-charles
 * Create sys255 directory in the home directory
 * Install tree package
-
-### Links
-* Lab Description - https://docs.google.com/document/d/125Ow1J6dk_h_MnZB4vrpCgLh4LokoBaU-RCKISzvHsY/edit
-* Personal Lab - https://docs.google.com/document/d/1BWHJgb-W7aCXk66L_lFHLQpgafUh8nKY93M4G9Kl4Jk/edit
