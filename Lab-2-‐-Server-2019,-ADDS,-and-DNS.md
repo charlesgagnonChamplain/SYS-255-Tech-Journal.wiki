@@ -30,7 +30,3 @@ Any sizable environment needs a Domain Name Server (DNS) so that you don't need 
 * Restart wks01
 * Generally from now use the normal account charles.gagnon@charles
 * Test steps with deliverable 3 questions
-
-### Links
-* Lab Description - https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit
-* Personal Lab - https://docs.google.com/document/d/1DGNooQraDNrN4uEWrtbvH8ulGpgsrU_pfECkMufepiQ/edit?usp=sharing
