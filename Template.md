@@ -7,6 +7,5 @@
 ### Steps and Notes
 * 
 
-### Links
-* Lab Description - 
-* Personal Lab - 
+### Extra
+* 
